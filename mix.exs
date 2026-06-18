@@ -8,7 +8,7 @@ defmodule WebVTT.MixProject do
     [
       app: :webvtt,
       version: @version,
-      elixir: "~> 1.20",
+      elixir: "~> 1.19",
       start_permanent: Mix.env() == :prod,
       elixirc_options: [warnings_as_errors: true],
       deps: deps(),
